@@ -228,6 +228,7 @@ Dendrograms help understand the hierarchical structure of the data, while PCA pr
 
 The project provides practical experience in unsupervised machine learning, data preprocessing, clustering, visualization, and model evaluation.
 
+---
 ##Author
 
 Tanvi
